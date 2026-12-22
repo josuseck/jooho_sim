@@ -24,7 +24,7 @@ case "${1:-pull}" in
     git add -A
     if git diff --cached --quiet; then echo "변경 없음 — 푸시 생략"; exit 0; fi
     MSG="${2:-레이싱 문서 업데이트 $(date +%y%m%d)}"
-    git commit -q -m "$MSG" -m "Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>"
+    git commit -q -m "$MSG" -m "Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>"
     git pull -q --rebase origin main
     git push -q origin main
     echo "푸시 완료 — $(git log -1 --format='%h %s')"
