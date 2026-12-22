@@ -6,7 +6,9 @@
 # 이 폴더는 레포의 스파스 체크아웃(레이싱 md + skills/레이싱.md + 이 스크립트만)
 set -e
 DIR="$HOME/Documents/claude/simracing"
-SKILL="$HOME/.claude/skills/레이싱.md"
+SKILL="$HOME/.claude/skills/레이싱/SKILL.md"
+mkdir -p "$(dirname "$SKILL")"
+rm -f "$HOME/.claude/skills/레이싱.md"   # 구버전(평면 파일) 정리 — 스킬로 안 잡힘
 cd "$DIR"
 export GIT_CONFIG_PARAMETERS="'core.quotepath=off'"
 
